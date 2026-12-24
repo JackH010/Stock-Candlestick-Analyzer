@@ -1,0 +1,31 @@
+# Visual Studio / MSBuild
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.pdb
+*.exe
+*.dll
+*.cache
+*.log
+*.nupkg
+*.snupkg
+packages/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Private or third-party datasets; only the synthetic demo is tracked
+*.csv
+!StockCandlestickAnalyzer/Data/Demo_daily.csv
